@@ -1,0 +1,64 @@
+.rba-timeline-container {
+  width: 100%;
+}
+
+.rb-timeline-header,
+.rb-timeline-row {
+  display: grid;
+  min-width: max-content;
+  grid-template-columns: 100px; /* Adjust for number of days */
+  /* grid-template-rows: minmax(10px, 1fr); */
+  border-bottom: 1px solid #999999;
+  /* border-image: repeating-linear-gradient(
+    to right,
+    #b3b3b3 0,
+    #b3b3b3 6px,
+    transparent 4px,
+    transparent 10px
+  );
+  border-image-slice: 1; */
+}
+
+.rb-timeline-header {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 2;
+}
+
+.rb-timeline-row {
+  grid-template-rows: minmax(36px, 1fr);
+}
+
+.rb-room-cell {
+  padding: 4px;
+  font-weight: bold;
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background-color: #1e2d2b;
+  color: white;
+  border-left: 1px solid #878687;
+  display: flex;
+}
+
+.rb-frontdesk-bg {
+  background-color: #099fb9;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  font-size: 9px;
+  @media (min-width: 640px) {
+    font-size: 12px;
+  }
+  @media (min-width: 1536px) {
+    font-size: 14px;
+  }
+}
+
+.rb-the-bg-img {
+  /* background-image: url("https://res.cloudinary.com/dt0mcvcq3/image/upload/v1747742676/Group_859_vdx7j2.png"); */
+  background-size: 100% 100%;
+}

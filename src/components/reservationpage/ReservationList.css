@@ -1,0 +1,4 @@
+.div-rl > * {
+  flex-shrink: 0;
+  text-align: center;
+}

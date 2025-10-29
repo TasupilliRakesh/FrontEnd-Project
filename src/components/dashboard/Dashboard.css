@@ -1,0 +1,24 @@
+.react-datepicker__input-container {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+  height: min-content !important;
+  display: block !important;
+  position: relative;
+  bottom: 2px;
+}
+
+/* .react-datepicker {
+  position: relative;
+  top: 20px;
+  z-index: 4 !important;
+} */
+
+.react-datepicker-popper {
+  position: absolute;
+  z-index: 4;
+}
+
+.react-datepicker__input-container input {
+  font-size: 10px;
+}

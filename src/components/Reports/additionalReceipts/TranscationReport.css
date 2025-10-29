@@ -1,0 +1,45 @@
+.wp { 
+  border: 2px solid red; /* This should definitely show up on the outer box */
+  width: 150px; /* Adjust width as needed */
+  /*height: 40px; /* Adjust height as needed */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+  border-radius: 0.375rem; /* Match Tailwind's rounded-md */
+  /* Ensure it doesn't get overridden by other styles if needed */
+  display: flex; /* Make it a flex container if needed for internal alignment */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Target the actual input field rendered by react-multi-date-picker */
+/* Use !important if default library styles are overriding your custom styles */
+.rmdp-input {
+  /* Reset default input styles if necessary */
+  background-color: white;
+  border :2px solid green ; /* Remove default input border if the outer .wp provides it */
+  outline: none;
+  font-size: 14px;
+  color: #333;
+  padding: 0 8px; /* Adjust padding to fit within the custom height */
+  width: 100%; /* Make the input fill the .wp width */
+  height: 100%; /* Make the input fill the .wp height */
+  box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+/* Optional: Style the calendar popover itself */
+.rmdp-calendar {
+  border-radius: 0.5rem; /* Rounded corners for the calendar */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* More prominent shadow for the popover */
+  font-family: Arial, sans-serif; /* Custom font for the calendar */
+}
+
+/* Example: Style the selected date */
+.rmdp-day.rmdp-selected span {
+  background-color: #3b82f6 !important; /* Tailwind blue-500 */
+  color: white !important;
+}
+
+/* Example: Style today's date */
+.rmdp-day.rmdp-today span {
+  border: 1px solid #22c55e !important; /* Tailwind green-500 */
+  color: #22c55e !important;
+} 

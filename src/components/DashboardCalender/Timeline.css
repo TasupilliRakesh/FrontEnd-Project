@@ -1,0 +1,111 @@
+.timeline-container {
+  width: 100%;
+}
+
+.timeline-header,
+.timeline-row {
+  display: grid;
+  min-width: max-content;
+  grid-template-columns: 100px repeat(14, minmax(150px, auto)); /* Adjust for number of days */
+  /* grid-template-rows: minmax(10px, 1fr); */
+  flex-shrink: 0;
+  /* overflow: hidden; */
+  border-bottom: 1px solid transparent;
+  border-image: repeating-linear-gradient(
+    to right,
+    #b3b3b3 0,
+    #b3b3b3 6px,
+    transparent 4px,
+    transparent 10px
+  );
+  border-image-slice: 1;
+}
+
+.timeline-header {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 2;
+}
+
+.timeline-row {
+  grid-template-rows: minmax(36px, 1fr);
+}
+
+.room-cell {
+  padding: 4px;
+  font-weight: bold;
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background-color: #1e2d2b;
+  color: white;
+  border-left: 1px solid #878687;
+  display: flex;
+}
+
+.date-cell {
+  width: 100%;
+  text-align: center;
+  border-right: 1px solid black;
+  border-top: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.booking-block {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.date-right-b {
+  border-right: 1px solid black;
+}
+
+.frontdesk-bg {
+  background-color: #099fb9;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  font-size: 9px;
+  @media (min-width: 640px) {
+    font-size: 12px;
+  }
+  @media (min-width: 1536px) {
+    font-size: 14px;
+  }
+}
+
+/* .cal-hei {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: calc(100% + 8.8px);
+  width: calc(100% + 5px);
+} */
+
+.cal-hei {
+  top: 53%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: calc(100% + 8.8px);
+  width: calc(100% + 5px);
+}
+
+.the-bg-img {
+  /* background-image: url("https://res.cloudinary.com/dt0mcvcq3/image/upload/v1747742676/Group_859_vdx7j2.png"); */
+  background-size: 100% 100%;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 50% 1ch auto; /* '1ch' = width of one character */
+  gap: 0.5rem;
+  margin-bottom: 4px;
+}

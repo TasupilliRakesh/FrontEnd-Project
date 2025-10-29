@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+.page-normal-case * {
+  text-transform: none !important;
+  font-family: "Roboto", sans-serif;
+}
+@media print {
+  .page-normal-case * {
+    text-transform: none !important;
+    font-family: "Roboto", sans-serif;
+  }
+}
+
+.page-upper-case {
+  text-transform: uppercase !important;
+}
